@@ -1,6 +1,3 @@
-Drupal2WordPress Plugin 
-=======================
-
 WordPress 3.x+ plugin for importing Drupal 7 (works for WordPress 4.x too)
 
 ## Features
