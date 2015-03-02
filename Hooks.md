@@ -4,14 +4,19 @@ More will be added to improve custom installations
 ### Importer Filters
 `drupal2wp_max_execution_time` 
  * Set the max_execution_time for the script
+
 `drupal2wp_drupal_post_types`
  * modify Drupal post_types (post types are an array of post_type as the key and the total as the value)
+
 `drupal2wp_drupal_roles`
  * modify Drupal roles
+
 `drupal2wp_drupal_terms`
  * modify Drupal terms
+
 `drupal2wp_modify_post_type`
  * modify post_type (1 arg - $post)
+
 `drupal2wp_modify_post`
  * modify post array (1 arg - $post)
 
