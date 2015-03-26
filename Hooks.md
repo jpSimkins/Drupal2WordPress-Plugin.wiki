@@ -16,6 +16,11 @@ NOTE: Not fully updated with the latest hooks. Will be updated soon.
 
 `drupal2wp_modify_post` - modify post array (1 arg - $post)
 
+`drupal2wp_errors` - Add errors to the complete page (1 arg - $errors) append to array and return array
+
+`drupal2wp_htaccess_rewrite_rules` - Add rewrite rules to the complete page (1 arg - $rewrites) append to array and return array
+
+
 ### Importer Hooks
 
 **Initialization**
