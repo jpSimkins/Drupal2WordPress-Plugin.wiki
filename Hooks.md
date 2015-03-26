@@ -24,15 +24,19 @@ NOTE: Not fully updated with the latest hooks. Will be updated soon.
 ### Importer Hooks
 
 **Initialization**
+
 `drupal2wp_init` - On initiation of the plugin (1 arg - $importObj)
 
 **Settings**
+
 `drupal2wp_fix_settings` - Runs after the initial fix settings is complete (1 arg - $importObj)
 
 **Truncate**
+
 `drupal2wp_importer_truncate` - Runs after the initial truncate is complete (1 arg - $importObj)
 
 **Terms**
+
 `drupal2wp_importer_terms` - Runs after the initial terms are imported (1 arg - $importObj)
 
 **Content**
