@@ -21,7 +21,7 @@ NOTE: Not fully updated with the latest hooks. Will be updated soon.
 `drupal2wp_htaccess_rewrite_rules` - Add rewrite rules to the complete page (1 arg - $rewrites) append to array and return array
 
 
-### Importer Hooks
+### Importer Actions
 
 **Initialization**
 
@@ -43,7 +43,7 @@ NOTE: Not fully updated with the latest hooks. Will be updated soon.
 
 **Content**
 
-Filter: `drupal2wp_modify_post_type` is called before drupal2wp_modify_post
+Filter: `drupal2wp_modify_post_type` is called before `drupal2wp_modify_post`
 
 Filter: `drupal2wp_modify_post` is called before post is saved
 
